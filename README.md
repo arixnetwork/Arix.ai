@@ -42,7 +42,7 @@ A comprehensive SaaS platform that helps developers, designers, and builders cre
 
 1. **Clone and Install**
 ```bash
-git clone <repo-url>
+git clone [<repo-url>](https://github.com/arixnetwork/Arix.ai.git)
 cd arix-help
 pnpm install
 ```
